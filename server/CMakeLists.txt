@@ -6,6 +6,7 @@ add_executable(forgefs_server
     ChunkDistributor.cpp
     UploadSession.cpp
     ReplicationMonitor.cpp
+    SessionManager.cpp
 )
 
 target_include_directories(forgefs_server PRIVATE ${CMAKE_SOURCE_DIR})
